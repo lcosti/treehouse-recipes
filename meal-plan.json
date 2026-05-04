@@ -1,0 +1,251 @@
+{
+  "plan": {
+    "title": "Weekly Low-GI Family Meal Plan",
+    "subtitle": "A low-GI week of dinners for the whole family, with adaptations for a 3-year-old and an 8-month-old who is weaning.",
+    "notes": "Set aside baby and toddler portions before seasoning the family meal. All estimated GI values are for the complete meal including protein and fat."
+  },
+  "meals": [
+    {
+      "id": "monday",
+      "day": "Monday",
+      "name": "Miso & Ginger Salmon Bowls with Brown Rice & Edamame",
+      "time": "25 mins",
+      "gi": 35,
+      "description": "Pan-seared salmon dressed in a light miso, ginger, and rice vinegar sauce, served over brown rice with edamame, cucumber, and shredded carrot.",
+      "tags": ["Low GI", "Omega-3", "High protein"],
+      "swap": "Teriyaki glaze replaced with a sugar-free miso & ginger dressing — same umami depth, none of the refined sugar.",
+      "serves": 2,
+      "ingredients": [
+        { "amount": 2, "unit": null, "name": "salmon fillets" },
+        { "amount": 150, "unit": "g", "name": "brown rice" },
+        { "amount": 100, "unit": "g", "name": "shelled edamame (frozen)" },
+        { "amount": 0.5, "unit": null, "name": "cucumber, thinly sliced" },
+        { "amount": 1, "unit": null, "name": "carrot, coarsely grated" },
+        { "amount": 1, "unit": "tbsp", "name": "white miso paste" },
+        { "amount": 1, "unit": "tsp", "name": "fresh ginger, finely grated" },
+        { "amount": 1, "unit": "tbsp", "name": "rice vinegar" },
+        { "amount": 1, "unit": "tsp", "name": "sesame oil" },
+        { "amount": 1, "unit": "tsp", "name": "low-salt soy sauce" },
+        { "amount": 1, "unit": "tsp", "name": "sesame seeds, to serve" },
+        { "amount": 1, "unit": "tbsp", "name": "olive oil" }
+      ],
+      "steps": [
+        { "title": "Cook the rice", "instruction": "Rinse the rice and cook per packet instructions (~25–30 mins). Drain and set aside.", "timer_seconds": 1500 },
+        { "title": "Make the dressing", "instruction": "Whisk together miso, ginger, rice vinegar, sesame oil, and soy sauce until smooth.", "timer_seconds": null },
+        { "title": "Cook edamame", "instruction": "Boil edamame for 3–4 minutes until tender. Drain.", "timer_seconds": 210 },
+        { "title": "Sear the salmon", "instruction": "Pat fillets dry. Heat olive oil in a non-stick pan on medium-high. Cook skin-side down 4 mins, flip, cook 2–3 mins more. Flake into large pieces.", "timer_seconds": 390 },
+        { "title": "Set aside baby portions", "instruction": "Before dressing, set aside plain salmon (bones removed), edamame, and mashed rice for the baby.", "timer_seconds": null },
+        { "title": "Assemble", "instruction": "Divide rice between bowls. Top with salmon, edamame, cucumber, and carrot. Drizzle with dressing and scatter sesame seeds.", "timer_seconds": null }
+      ],
+      "adaptations": {
+        "toddler": "Keep the dressing very light or skip it entirely — the salmon is delicious plain. Brown rice and edamame are great textures, and miso in small amounts is fine.",
+        "baby": "Plain flaked salmon (bones removed), mashed brown rice, and soft edamame set aside before dressing. Grated carrot works well as a finger food."
+      }
+    },
+    {
+      "id": "tuesday",
+      "day": "Tuesday",
+      "name": "Lemon Chicken with Roasted Veg & Bulgur Wheat",
+      "time": "30 mins",
+      "gi": 40,
+      "description": "Chicken thighs roasted with courgette, red pepper, and cherry tomatoes in lemon and olive oil, served over nutty bulgur wheat with fresh herbs.",
+      "tags": ["Low GI", "One tray", "Mediterranean"],
+      "swap": "Couscous (GI ~65) replaced with bulgur wheat (GI ~46) — nuttier, more filling, and significantly lower GI.",
+      "serves": 2,
+      "ingredients": [
+        { "amount": 4, "unit": null, "name": "chicken thighs (bone-in)" },
+        { "amount": 150, "unit": "g", "name": "bulgur wheat" },
+        { "amount": 1, "unit": null, "name": "courgette, sliced into half-moons" },
+        { "amount": 1, "unit": null, "name": "red pepper, roughly chopped" },
+        { "amount": 150, "unit": "g", "name": "cherry tomatoes" },
+        { "amount": 1, "unit": null, "name": "lemon, juice and zest" },
+        { "amount": 3, "unit": "tbsp", "name": "olive oil" },
+        { "amount": 2, "unit": null, "name": "garlic cloves, crushed" },
+        { "amount": 1, "unit": "handful", "name": "flat-leaf parsley" },
+        { "amount": null, "unit": null, "name": "salt and pepper" }
+      ],
+      "steps": [
+        { "title": "Preheat oven", "instruction": "Heat oven to 200°C/180°C fan. Toss the chicken, courgette, pepper, and tomatoes with olive oil, garlic, lemon zest, salt, and pepper on a large baking tray.", "timer_seconds": null },
+        { "title": "Set aside baby veg", "instruction": "Reserve some plain veg before adding seasoning for the baby.", "timer_seconds": null },
+        { "title": "Roast", "instruction": "Roast for 25–30 minutes until the chicken is golden and cooked through.", "timer_seconds": 1650 },
+        { "title": "Cook bulgur wheat", "instruction": "Pour boiling water over bulgur wheat (1.5x the volume), cover and leave 15 mins. Fluff with a fork and stir through lemon juice and parsley.", "timer_seconds": 900 },
+        { "title": "Serve", "instruction": "Spoon bulgur wheat onto plates, top with roasted chicken and veg.", "timer_seconds": null }
+      ],
+      "adaptations": {
+        "toddler": "Bulgur wheat is slightly chewier than couscous but most children take to it well. Pull chicken off the bone and chop the veg small. A drizzle of olive oil keeps things moist.",
+        "baby": "Reserve plain roasted veg and chicken before seasoning. Bulgur wheat can be softened with extra water and mashed. Soft courgette and pepper strips are excellent weaning finger foods."
+      }
+    },
+    {
+      "id": "wednesday",
+      "day": "Wednesday",
+      "name": "Beef & Black Bean Tacos with Avocado & Slaw",
+      "time": "25 mins",
+      "gi": 38,
+      "description": "Lean beef mince with cumin, smoked paprika, and black beans in corn tortillas, with crunchy slaw, sliced avocado, and lime.",
+      "tags": ["Low GI", "High fibre", "Iron-rich"],
+      "swap": "Flour tortillas (GI ~70) replaced with corn tortillas (GI ~52). Black beans and avocado keep the overall GI low.",
+      "serves": 2,
+      "ingredients": [
+        { "amount": 300, "unit": "g", "name": "lean beef mince" },
+        { "amount": 400, "unit": "g", "name": "black beans (1 can), drained" },
+        { "amount": 6, "unit": null, "name": "small corn tortillas" },
+        { "amount": 1, "unit": null, "name": "avocado, sliced" },
+        { "amount": 1, "unit": "tsp", "name": "ground cumin" },
+        { "amount": 1, "unit": "tsp", "name": "smoked paprika" },
+        { "amount": 1, "unit": null, "name": "garlic clove, crushed" },
+        { "amount": 200, "unit": "g", "name": "chopped tomatoes (½ can)" },
+        { "amount": 0.25, "unit": null, "name": "white cabbage, finely shredded" },
+        { "amount": 1, "unit": null, "name": "carrot, grated" },
+        { "amount": 1, "unit": null, "name": "lime" },
+        { "amount": 1, "unit": "tbsp", "name": "olive oil" }
+      ],
+      "steps": [
+        { "title": "Make the slaw", "instruction": "Toss shredded cabbage and grated carrot with a squeeze of lime and a pinch of salt. Set aside.", "timer_seconds": null },
+        { "title": "Cook the mince", "instruction": "Heat oil in a pan, brown the mince. Set aside a little plain mince for the baby before adding spices.", "timer_seconds": null },
+        { "title": "Add spices", "instruction": "Add garlic, cumin, and paprika to the pan. Cook 1 min, then add tomatoes and black beans. Simmer 8–10 mins.", "timer_seconds": 540 },
+        { "title": "Warm tortillas", "instruction": "Warm tortillas in a dry pan or directly over a gas flame for 30 seconds each.", "timer_seconds": null },
+        { "title": "Serve", "instruction": "Lay everything out and let everyone build their own tacos.", "timer_seconds": null }
+      ],
+      "adaptations": {
+        "toddler": "Build-your-own nights are brilliant at this age. Keep the mince mildly seasoned. Avocado is nearly always a hit, and corn tortillas are sturdy enough for small hands.",
+        "baby": "Set aside plain beef mince and black beans before adding spice. Mash beans with avocado for a creamy, iron-rich combination. Beef is an excellent source of iron and zinc."
+      }
+    },
+    {
+      "id": "thursday",
+      "day": "Thursday",
+      "name": "Mild Chicken & Spinach Curry with Basmati Rice",
+      "time": "30 mins",
+      "gi": 42,
+      "description": "A gently spiced chicken thigh curry with wilted spinach, coconut milk, and tomatoes, served with fluffy basmati rice. Fragrant rather than hot.",
+      "tags": ["Low GI", "Iron-rich", "Batch-cook"],
+      "swap": "Jasmine rice (GI ~75) replaced with basmati (GI ~52) — a simple swap that makes a real difference.",
+      "serves": 2,
+      "ingredients": [
+        { "amount": 4, "unit": null, "name": "chicken thighs, boneless, diced" },
+        { "amount": 150, "unit": "g", "name": "basmati rice" },
+        { "amount": 400, "unit": "ml", "name": "coconut milk (1 can)" },
+        { "amount": 400, "unit": "g", "name": "chopped tomatoes (1 can)" },
+        { "amount": 100, "unit": "g", "name": "baby spinach" },
+        { "amount": 1, "unit": null, "name": "onion, finely diced" },
+        { "amount": 2, "unit": null, "name": "garlic cloves, crushed" },
+        { "amount": 1, "unit": "tsp", "name": "fresh ginger, grated" },
+        { "amount": 1, "unit": "tsp", "name": "mild curry powder" },
+        { "amount": 0.5, "unit": "tsp", "name": "turmeric" },
+        { "amount": 0.5, "unit": "tsp", "name": "cumin" },
+        { "amount": 1, "unit": "tbsp", "name": "oil" }
+      ],
+      "steps": [
+        { "title": "Cook the rice", "instruction": "Rinse basmati and cook per packet instructions. Keep warm.", "timer_seconds": null },
+        { "title": "Soften aromatics", "instruction": "Heat oil in a deep pan. Cook onion 5 mins until soft. Add garlic, ginger, and all spices. Cook 1–2 mins.", "timer_seconds": 420 },
+        { "title": "Add chicken", "instruction": "Add diced chicken and brown lightly. Pour in coconut milk and tomatoes. Simmer 15 mins.", "timer_seconds": 900 },
+        { "title": "Set aside baby portion", "instruction": "Ladle out some plain chicken and sauce before seasoning further. Blend or mash as needed.", "timer_seconds": null },
+        { "title": "Finish", "instruction": "Stir in spinach and let it wilt for 2 mins. Season and serve with basmati.", "timer_seconds": 120 }
+      ],
+      "adaptations": {
+        "toddler": "Keep the curry mild and creamy. Basmati is slightly firmer than jasmine but most children don't notice. Flatbread or naan for dipping always goes down well.",
+        "baby": "Set aside a portion before adding spice. Plain chicken and spinach in coconut milk with soft basmati is a brilliant weaning meal. Spinach is a great source of iron."
+      }
+    },
+    {
+      "id": "friday",
+      "day": "Friday",
+      "name": "Soy & Sesame Chicken with Soba Noodles & Pak Choi",
+      "time": "25 mins",
+      "gi": 38,
+      "description": "Chicken thigh strips in a light soy, sesame, and ginger sauce, wok-fried with pak choi and spring onion, served over nutty soba noodles.",
+      "tags": ["Low GI", "Quick cook", "High protein"],
+      "swap": "Honey glaze and rice noodles (GI ~61) replaced with soba noodles (GI ~46) and a soy-sesame-ginger sauce.",
+      "serves": 2,
+      "ingredients": [
+        { "amount": 2, "unit": null, "name": "chicken thighs, boneless, sliced into strips" },
+        { "amount": 150, "unit": "g", "name": "soba noodles" },
+        { "amount": 2, "unit": null, "name": "heads pak choi, halved" },
+        { "amount": 3, "unit": null, "name": "spring onions, sliced" },
+        { "amount": 2, "unit": "tbsp", "name": "low-salt soy sauce" },
+        { "amount": 1, "unit": "tsp", "name": "sesame oil" },
+        { "amount": 1, "unit": "tsp", "name": "fresh ginger, grated" },
+        { "amount": 1, "unit": null, "name": "garlic clove, crushed" },
+        { "amount": 1, "unit": "tbsp", "name": "sesame seeds" },
+        { "amount": 1, "unit": "tbsp", "name": "oil" }
+      ],
+      "steps": [
+        { "title": "Cook noodles", "instruction": "Cook soba noodles per packet (usually 4–5 mins). Drain, rinse under cold water, set aside.", "timer_seconds": 270 },
+        { "title": "Mix sauce", "instruction": "Combine soy sauce, sesame oil, ginger, and garlic in a small bowl.", "timer_seconds": null },
+        { "title": "Cook chicken", "instruction": "Heat oil in a wok on high. Add chicken and cook 5–6 mins until golden. Set aside a little plain chicken for the baby.", "timer_seconds": 330 },
+        { "title": "Add veg", "instruction": "Add pak choi and spring onion to the wok. Stir-fry 2–3 mins. Return chicken and noodles.", "timer_seconds": 150 },
+        { "title": "Finish", "instruction": "Pour sauce over, toss everything together, and serve scattered with sesame seeds.", "timer_seconds": null }
+      ],
+      "adaptations": {
+        "toddler": "Soba noodles work well with a light soy sauce. Keep the sauce light and cut noodles shorter. Pak choi softens nicely and has a mild flavour most children enjoy.",
+        "baby": "Set aside plain chicken and pak choi before adding sauce. Soba noodles cut short make great finger food. Pak choi is rich in calcium and softens to a good weaning texture."
+      }
+    },
+    {
+      "id": "saturday",
+      "day": "Saturday",
+      "name": "Prawn Stir-fry with Soba Noodles & Greens",
+      "time": "20 mins",
+      "gi": 36,
+      "description": "King prawns wok-fried with pak choi, sugar snap peas, and spring onion in a light ginger and soy sauce, tossed through nutty soba noodles.",
+      "tags": ["Low GI", "Quick cook", "High protein"],
+      "swap": "Rice noodles (GI ~61) replaced with soba noodles (GI ~46).",
+      "serves": 2,
+      "ingredients": [
+        { "amount": 200, "unit": "g", "name": "raw king prawns" },
+        { "amount": 150, "unit": "g", "name": "soba noodles" },
+        { "amount": 2, "unit": null, "name": "heads pak choi, leaves separated" },
+        { "amount": 100, "unit": "g", "name": "sugar snap peas" },
+        { "amount": 3, "unit": null, "name": "spring onions, sliced" },
+        { "amount": 2, "unit": "tbsp", "name": "low-salt soy sauce" },
+        { "amount": 1, "unit": "tsp", "name": "fresh ginger, grated" },
+        { "amount": 1, "unit": "tsp", "name": "sesame oil" },
+        { "amount": 1, "unit": "tbsp", "name": "oil" }
+      ],
+      "steps": [
+        { "title": "Cook noodles", "instruction": "Cook soba noodles per packet. Drain and rinse under cold water.", "timer_seconds": 270 },
+        { "title": "Mix sauce", "instruction": "Combine soy sauce, ginger, and sesame oil.", "timer_seconds": null },
+        { "title": "Cook prawns", "instruction": "Heat wok on high. Add oil and cook prawns 2–3 mins until pink. Set some aside plain for the baby. Remove from wok.", "timer_seconds": 150 },
+        { "title": "Stir-fry veg", "instruction": "Add pak choi, sugar snaps, and spring onion. Stir-fry 2–3 mins.", "timer_seconds": 150 },
+        { "title": "Finish", "instruction": "Return prawns and noodles to the wok, pour over sauce, toss and serve immediately.", "timer_seconds": null }
+      ],
+      "adaptations": {
+        "toddler": "Prawns are a great protein for adventurous toddlers. Keep the sauce very light on soy. Sugar snap peas and soba noodles are satisfying textures for little ones.",
+        "baby": "Introduce prawns carefully if a first exposure. Set aside plain prawn, pak choi, and noodles before saucing. Chop finely or blend with a little water."
+      }
+    },
+    {
+      "id": "sunday",
+      "day": "Sunday",
+      "name": "Sheet Pan Lemon Chicken with Sweet Potato & Broccoli",
+      "time": "40 mins",
+      "gi": 44,
+      "description": "Chicken thighs, sweet potato chunks, and broccoli florets roasted together on one tray with lemon, garlic, and olive oil. Minimal washing up, maximum flavour.",
+      "tags": ["Low GI", "One tray", "Great leftovers"],
+      "swap": null,
+      "serves": 2,
+      "ingredients": [
+        { "amount": 4, "unit": null, "name": "chicken thighs (bone-in)" },
+        { "amount": 2, "unit": null, "name": "medium sweet potatoes, cubed" },
+        { "amount": 1, "unit": null, "name": "head broccoli, cut into florets" },
+        { "amount": 1, "unit": null, "name": "lemon, sliced" },
+        { "amount": 3, "unit": null, "name": "garlic cloves, crushed" },
+        { "amount": 3, "unit": "tbsp", "name": "olive oil" },
+        { "amount": 1, "unit": "tsp", "name": "dried oregano" },
+        { "amount": null, "unit": null, "name": "salt and pepper" }
+      ],
+      "steps": [
+        { "title": "Preheat oven", "instruction": "Heat oven to 200°C/180°C fan.", "timer_seconds": null },
+        { "title": "Prep the tray", "instruction": "Toss sweet potato with olive oil, garlic, oregano, salt, and pepper on a large baking tray. Add chicken thighs and lemon slices on top.", "timer_seconds": null },
+        { "title": "Roast", "instruction": "Roast for 25 mins. Add broccoli (tossed in a little oil), and roast a further 15 mins until everything is golden and cooked through.", "timer_seconds": 2400 },
+        { "title": "Set aside baby portions", "instruction": "Remove some plain sweet potato and broccoli for the baby before the final seasoning check.", "timer_seconds": null },
+        { "title": "Serve", "instruction": "Shred or pull the chicken and serve straight from the tray.", "timer_seconds": null }
+      ],
+      "adaptations": {
+        "toddler": "A relaxed Sunday dinner with familiar textures. Sweet potato and broccoli are reliably popular. Leftover chicken makes a brilliant lunchbox filler on Monday.",
+        "baby": "Soft sweet potato, tender broccoli, and shredded chicken are all ideal weaning textures. Roast the baby's portion a little longer for extra softness. No added salt needed."
+      }
+    }
+  ]
+}
